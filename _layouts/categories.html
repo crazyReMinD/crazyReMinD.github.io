@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+<section class="banner banner-small">
+  <div class="container banner-inner">
+    <h1 class="banner-title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="banner-subtitle">{{ page.subtitle }}</p>{% endif %}
+  </div>
+</section>
+<section class="container content">
+  {{ content }}
+</section>

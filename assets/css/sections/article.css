@@ -1,0 +1,13 @@
+.article { max-width: 760px; }
+.article h2 { margin: 2rem 0 .8rem; color: var(--ink); font-size: 1.4rem; font-weight: 400; }
+.article h3 { margin: 1.6rem 0 .6rem; color: var(--ink); font-size: 1.15rem; font-weight: 600; }
+.article p, .article li { color: var(--body); }
+.article blockquote { margin: 1.4rem 0; padding: .6rem 1.2rem; border-left: 3px solid var(--highlight); background: var(--panel); color: var(--muted); }
+.article table { width: 100%; border-collapse: collapse; margin: 1.4rem 0; font-family: var(--sans); font-size: .9rem; }
+.article th, .article td { padding: .5rem .7rem; border: 1px solid var(--line); text-align: left; }
+.article th { background: var(--panel); color: var(--ink); }
+.article :not(pre) > code { padding: .12em .35em; border-radius: 3px; background: var(--landing); color: var(--accent); font-size: .9em; }
+.article pre { overflow-x: auto; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .86rem; line-height: 1.6; }
+.article img { max-width: 100%; height: auto; border-radius: 4px; }
+.article hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.post-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: .88rem; }

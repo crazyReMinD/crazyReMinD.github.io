@@ -1,4 +1,48 @@
 ---
-layout: home
-# Index page
+layout: default
+class: home
 ---
+
+<section class="banner">
+  <div class="container banner-inner">
+    <h1 class="banner-title">{{ site.subtitle }}</h1>
+    <p class="banner-meta">{{ site.description }}</p>
+    <p class="banner-links">
+      <a href="https://github.com/{{ site.github_username }}">GitHub ↗</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </div>
+</section>
+
+<section class="container content content-home">
+  <div class="entry-list">
+    {% for post in site.posts %}
+    {% if post.topmost == true and paginator.page == 1 %}
+    <article class="entry landed">
+      <div class="entry-mark">置顶</div>
+      <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="entry-summary">{{ post.excerpt | strip_html | strip | truncate: 180 }}</p>
+      <div class="entry-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>{% for cat in post.categories %}<span class="dot">·</span><a href="{{ '/categories/' | relative_url }}#{{ cat }}">{{ cat }}</a>{% endfor %}</div>
+    </article>
+    {% endif %}
+    {% endfor %}
+
+    {% for post in paginator.posts %}
+    {% if post.topmost != true %}
+    <article class="entry">
+      <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="entry-summary">{{ post.excerpt | strip_html | strip | truncate: 180 }}</p>
+      <div class="entry-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>{% for cat in post.categories %}<span class="dot">·</span><a href="{{ '/categories/' | relative_url }}#{{ cat }}">{{ cat }}</a>{% endfor %}</div>
+    </article>
+    {% endif %}
+    {% endfor %}
+  </div>
+
+  {% if paginator.total_pages > 1 %}
+  <nav class="pagination">
+    {% if paginator.previous_page %}<a href="{% if paginator.previous_page == 1 %}{{ '/' | relative_url }}{% else %}{{ '/page' | relative_url }}{{ paginator.previous_page }}/{% endif %}">« 上一页</a>{% endif %}
+    <span>{{ paginator.page }} / {{ paginator.total_pages }}</span>
+    {% if paginator.next_page %}<a href="{{ '/page' | relative_url }}{{ paginator.next_page }}/">下一页 »</a>{% endif %}
+  </nav>
+  {% endif %}
+</section>

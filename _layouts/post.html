@@ -1,0 +1,23 @@
+---
+layout: default
+---
+
+<section class="banner banner-small">
+  <div class="container banner-inner">
+    <h1 class="banner-title">{{ page.title }}</h1>
+    <p class="banner-meta">
+      {{ page.date | date: "%Y/%m/%d" }}
+      {% for cat in page.categories %}<span class="dot">·</span><a href="{{ '/categories/' | relative_url }}#{{ cat }}">{{ cat }}</a>{% endfor %}
+    </p>
+  </div>
+</section>
+
+<section class="container content">
+  <article class="article markdown-body">
+    {{ content }}
+  </article>
+  <nav class="post-nav">
+    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+</section>

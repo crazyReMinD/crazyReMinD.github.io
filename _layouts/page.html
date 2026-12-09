@@ -1,0 +1,23 @@
+---
+layout: default
+---
+
+<section class="banner{% if page.layout == 'post' %} banner-small{% endif %}">
+  <div class="container banner-inner">
+    <h1 class="banner-title">{{ page.title | default: site.title }}</h1>
+    {% if page.subtitle %}<p class="banner-subtitle">{{ page.subtitle }}</p>{% endif %}
+    {% if page.date %}<p class="banner-meta">{{ page.date | date: "%Y/%m/%d" }} · {{ site.author }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="container content">
+  <article class="article markdown-body">
+    {{ content }}
+  </article>
+  {% if page.date %}
+  <nav class="post-nav">
+    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+  {% endif %}
+</section>
