@@ -3,6 +3,7 @@ title: 如何发布一篇新文章
 date: 2026-12-01 12:00:00 +0800
 categories: [技术文档, 本站使用]
 tags: [Markdown, 写作规范]
+mermaid: true
 pin: true
 ---
 
@@ -16,6 +17,7 @@ title: 文章标题 # 显示用，写中文
 date: 2026-12-01 12:00:00 +0800
 categories: [技术文档, 网络] # 第一层是类型，第二层是子类
 tags: [Python, 排障]
+mermaid: true # 可选：文中有 mermaid 代码块时写 true
 pin: true # 可选：置顶到首页
 ---
 ```
