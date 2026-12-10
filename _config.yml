@@ -16,7 +16,7 @@ timezone: Asia/Shanghai
 
 title: crazyReMinD # the main title
 
-tagline: 记录技术文档与个人感想 · 保持思考 # it will display as the subtitle
+tagline: 记录技术文档与个人感想 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   crazyReMinD 的个人博客：技术文档与个人感想。
