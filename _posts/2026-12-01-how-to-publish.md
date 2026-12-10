@@ -5,6 +5,7 @@ categories: [技术文档, 本站使用]
 tags: [Markdown, 写作规范]
 mermaid: true
 pin: true
+topmost: true
 ---
 
 在 `_posts/` 目录下新建一个 Markdown 文件，文件名格式为 `年-月-日-英文文件名.md`，push 后一两分钟自动上线。
