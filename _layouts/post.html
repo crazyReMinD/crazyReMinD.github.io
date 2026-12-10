@@ -7,7 +7,7 @@ layout: default
     <h1 class="banner-title">{{ page.title }}</h1>
     <p class="banner-meta">
       {{ page.date | date: "%Y/%m/%d" }}
-      {% for cat in page.categories %}<span class="dot">·</span><a href="{{ '/categories/' | relative_url }}#{{ cat }}">{{ cat }}</a>{% endfor %}
+      {% for cat in page.categories %}<span class="dot">·</span><a href="{{ '/categories/' }}#{{ cat }}">{{ cat }}</a>{% endfor %}
     </p>
   </div>
 </section>
@@ -17,7 +17,7 @@ layout: default
     {{ content }}
   </article>
   <nav class="post-nav">
-    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
-    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+    {% if page.previous.url %}<a href="{{ page.previous.url }}">← {{ page.previous.title }}</a>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url }}">{{ page.next.title }} →</a>{% endif %}
   </nav>
 </section>

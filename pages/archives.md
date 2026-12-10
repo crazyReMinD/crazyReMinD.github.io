@@ -13,6 +13,6 @@ permalink: /archives/
     <ul class="post-list">
     {% assign current_year = year %}
   {% endif %}
-  <li><time>{{ post.date | date: "%m-%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  <li><time>{{ post.date | date: "%m-%d" }}</time><a href="{{ post.url }}">{{ post.title }}</a></li>
 {% endfor %}
 {% if current_year != '' %}</ul>{% endif %}

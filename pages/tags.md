@@ -10,7 +10,7 @@ permalink: /tags/
   <h2 class="category-name">{{ tag[0] }}</h2>
   <ul class="post-list">
     {% for post in tag[1] %}
-    <li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    <li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url }}">{{ post.title }}</a></li>
     {% endfor %}
   </ul>
 </section>
